@@ -1,0 +1,23 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Config & Credentials
+.env
+.env.local
+firebase-credentials.json
+auth-token.json
+config.toml
+
+# OS
+.DS_Store
+Thumbs.db
